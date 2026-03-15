@@ -1,0 +1,5 @@
+# Set your Gemini API key here
+$env:GEMINI_API_KEY="AIzaSyC2zftxNiO-Pn9w0dBhCtsdx0CoIhORurM"
+
+# Run the application
+python app.py
